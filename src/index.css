@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #2E4A3E;
+  --color-brand-natural: #486856;
+  --color-brand-gold: #A88E5D;
+  --color-brand-beige: #F6F2EC;
+  --color-brand-text: #2A2A2A;
+
+  --font-heading: 'Playfair Display', 'Cormorant', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    color: var(--color-brand-text);
+    background-color: white;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
